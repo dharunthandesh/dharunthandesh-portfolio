@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #080A0F;
+  --color-deep: #0C1018;
+  --color-graphite: #141923;
+  --color-royal: #4169E1;
+  --color-ice: #91B8FF;
+  --color-silver: #F1F3F7;
+  --color-muted: #8E97A8;
+
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-obsidian: #080A0F;
+  --bg-deep: #0C1018;
+  --bg-graphite: #141923;
+  --accent-royal: #4169E1;
+  --accent-ice: #91B8FF;
+  --ink-silver: #F1F3F7;
+  --ink-muted: #8E97A8;
+  --border-subtle: rgba(241, 243, 247, 0.085);
+  --border-accent: rgba(145, 184, 255, 0.24);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--ink-silver);
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--ink-silver);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: rgba(65, 105, 225, 0.42);
+  color: #F1F3F7;
+}
+
+/* Restrained editorial film grain */
+.film-grain {
+  position: fixed;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+/* Subtle horizontal architectural grid line */
+.editorial-rule {
+  border-color: var(--border-subtle);
+}
+
+/* Monochrome portrait treatment with dark radial vignette + subtle blue rim */
+.portrait-vignette {
+  mask-image: radial-gradient(ellipse 78% 82% at 50% 42%, #000 54%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 78% 82% at 50% 42%, #000 54%, transparent 100%);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(145, 184, 255, 0.18);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(65, 105, 225, 0.55);
+}
+
+/* Focus accessibility ring */
+:focus-visible {
+  outline: 2px solid var(--accent-ice);
+  outline-offset: 3px;
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtlePulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-subtle-pulse {
+    animation: none;
+  }
+}
+
+/* Clean print stylesheet for Recruiter Mode / Résumé */
+@media print {
+  @page {
+    margin: 14mm;
+    size: A4;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+
+  .no-print,
+  .film-grain {
+    display: none !important;
+  }
+
+  .print-surface {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    border-color: #CBD5E1 !important;
+  }
+
+  .print-muted {
+    color: #475569 !important;
+  }
+}
+
