@@ -29,7 +29,7 @@ export function ScreenPortal({
   return (
     <div
       className={cn(
-        "pointer-events-none absolute inset-0 z-[70] flex items-center justify-center transition-opacity duration-700 ease-out",
+        "pointer-events-none absolute inset-0 z-[70] flex items-center justify-center overflow-hidden transition-opacity duration-700 ease-out",
         portalOpen ? "opacity-100" : "opacity-0",
         dissolveOut && "opacity-0"
       )}

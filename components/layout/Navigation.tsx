@@ -121,13 +121,23 @@ export function Navigation() {
           <Link
             href={isRecruiter ? "/" : "/recruiter"}
             className={cn(
-              "flex h-8 items-center rounded-full border px-3.5 text-[12px] font-medium transition",
+              "flex h-8 shrink-0 items-center rounded-full border px-2.5 text-[11px] font-medium whitespace-nowrap transition sm:px-3.5 sm:text-[12px]",
               isRecruiter
                 ? "border-[#4169E1]/70 bg-[#4169E1]/18 text-[#F1F3F7] hover:bg-[#4169E1]/30"
                 : "border-white/[0.18] bg-[#F1F3F7]/[0.05] text-[#F1F3F7] hover:border-[#4169E1] hover:bg-[#4169E1]/18"
             )}
           >
-            {isRecruiter ? "Experience Mode" : "Recruiter Mode"}
+            {isRecruiter ? (
+              <>
+                <span className="hidden sm:inline">Experience Mode</span>
+                <span className="sm:hidden">Portfolio</span>
+              </>
+            ) : (
+              <>
+                <span className="hidden sm:inline">Recruiter Mode</span>
+                <span className="sm:hidden">Résumé</span>
+              </>
+            )}
           </Link>
 
           <button

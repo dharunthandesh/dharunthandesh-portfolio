@@ -171,8 +171,8 @@ export function DeveloperTerminal() {
                   key={i}
                   className={
                     entry.accent
-                      ? "whitespace-pre-wrap text-[#F1F3F7]"
-                      : "whitespace-pre-wrap text-[#B0BACB]"
+                      ? "whitespace-pre-wrap break-words text-[#F1F3F7]"
+                      : "whitespace-pre-wrap break-words text-[#B0BACB]"
                   }
                 >
                   {line}

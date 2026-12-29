@@ -31,7 +31,7 @@ export function RecruiterMode() {
   );
 
   return (
-    <main className="min-h-screen bg-[#080A0F] pt-24 pb-20 text-[#E6ECF5]">
+    <main className="min-h-screen overflow-x-clip bg-[#080A0F] pt-24 pb-20 text-[#E6ECF5]">
       <div className="mx-auto max-w-[980px] px-5 sm:px-8">
         {/* Top utility bar (hidden in print) */}
         <div className="no-print mb-8 flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.08] pb-5">
@@ -66,7 +66,7 @@ export function RecruiterMode() {
         </div>
 
         {/* Printable Dossier Sheet */}
-        <div className="print-surface border border-white/[0.1] bg-[#0C1018]/92 p-7 sm:p-10">
+        <div className="print-surface border border-white/[0.1] bg-[#0C1018]/92 p-5 sm:p-10">
           {/* Header */}
           <header className="border-b border-white/[0.1] pb-7">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
@@ -86,8 +86,8 @@ export function RecruiterMode() {
                   <MapPin className="h-3.5 w-3.5 text-[#91B8FF]" />
                   {PROFILE.location}
                 </p>
-                <p className="flex items-center gap-2 sm:justify-end">
-                  <Mail className="h-3.5 w-3.5 text-[#91B8FF]" />
+                <p className="flex items-center gap-2 break-all sm:justify-end">
+                  <Mail className="h-3.5 w-3.5 shrink-0 text-[#91B8FF]" />
                   <a href={`mailto:${PROFILE.email}`} className="hover:text-[#F1F3F7]">
                     {PROFILE.email}
                   </a>

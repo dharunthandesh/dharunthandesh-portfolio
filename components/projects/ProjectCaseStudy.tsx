@@ -23,7 +23,7 @@ export function ProjectCaseStudy({
   nextProject,
 }: ProjectCaseStudyProps) {
   return (
-    <main className="min-h-screen bg-[#080A0F] pt-24 pb-24">
+    <main className="min-h-screen overflow-x-clip bg-[#080A0F] pt-24 pb-24">
       <article className="mx-auto max-w-[1160px] px-5 sm:px-8 lg:px-12">
         {/* Back link */}
         <Link
@@ -47,7 +47,7 @@ export function ProjectCaseStudy({
             </span>
           </div>
 
-          <h1 className="mt-6 font-display text-[clamp(2.4rem,6vw,4.8rem)] font-bold leading-[0.98] tracking-[-0.035em] text-[#F1F3F7]">
+          <h1 className="mt-6 font-display text-[clamp(2rem,6vw,4.8rem)] font-bold leading-[1.0] tracking-[-0.032em] text-[#F1F3F7] break-words">
             {project.title}
           </h1>
           <p className="mt-3 font-mono text-[13.5px] text-[#91B8FF]">
@@ -82,15 +82,15 @@ export function ProjectCaseStudy({
 
         {/* Problem & Solution */}
         <section className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div className="border border-white/[0.08] bg-[#0C1018]/80 p-7">
+          <div className="border border-white/[0.08] bg-[#0C1018]/80 p-5 sm:p-7">
             <p className="font-mono text-[10.5px] tracking-[0.2em] text-[#91B8FF] uppercase">
               01 · Problem Addressed
             </p>
-            <p className="mt-4 text-[15.5px] leading-[1.74] text-[#B8C2D4]">
+            <p className="mt-4 text-[15px] leading-[1.74] text-[#B8C2D4] sm:text-[15.5px]">
               {project.problem}
             </p>
           </div>
-          <div className="border border-white/[0.08] bg-[#0C1018]/80 p-7">
+          <div className="border border-white/[0.08] bg-[#0C1018]/80 p-5 sm:p-7">
             <p className="font-mono text-[10.5px] tracking-[0.2em] text-[#91B8FF] uppercase">
               02 · Solution Approach
             </p>

@@ -140,7 +140,7 @@ export function SkillsVisualization() {
           </div>
 
           {/* Inspector panel for active node */}
-          <div className="flex flex-col justify-between border border-white/[0.09] bg-[#0C1018]/90 p-7">
+          <div className="flex flex-col justify-between border border-white/[0.09] bg-[#0C1018]/90 p-5 sm:p-7">
             <div>
               <p className="font-mono text-[10.5px] tracking-[0.2em] text-[#91B8FF] uppercase">
                 {activeGroup.shortLabel} · ACTIVE NODE

@@ -21,7 +21,7 @@ export function AchievementsSection() {
         <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-2">
           {/* 1. VYOMA Innovation Challenge — ₹12,00,000 */}
           <article className="flex flex-col overflow-hidden border border-[#4169E1]/35 bg-[#0C1018]/90">
-            <div className="relative h-[320px] w-full bg-[#F4F6FA] sm:h-[360px]">
+            <div className="relative h-[250px] w-full bg-[#F4F6FA] sm:h-[360px]">
               <Image
                 src="/assets/projects/avera-vyoma-poster.jpg"
                 alt="Official announcement poster for Team Sahyak Mitra AVERA winning ₹12,00,000 at VYOMA Innovation Challenge"
@@ -31,7 +31,7 @@ export function AchievementsSection() {
               />
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-7">
+            <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 font-mono text-[10.5px] tracking-[0.16em] uppercase">
                   <Trophy className="h-3.5 w-3.5 text-[#91B8FF]" />
@@ -40,7 +40,7 @@ export function AchievementsSection() {
                   <span className="text-[#8E97A8]">Sep 2026</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-[26px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#F1F3F7]">
+                <h3 className="mt-4 font-display text-[22px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#F1F3F7] break-words sm:text-[26px]">
                   VYOMA Innovation Challenge ’26
                 </h3>
                 <p className="mt-3 text-[14.5px] leading-[1.68] text-[#B3BDCE]">
@@ -56,7 +56,7 @@ export function AchievementsSection() {
 
           {/* 2. SRM Easwari Student Startup Award */}
           <article className="flex flex-col overflow-hidden border border-white/[0.1] bg-[#0C1018]/90">
-            <div className="relative h-[320px] w-full bg-[#080A0F] sm:h-[360px]">
+            <div className="relative h-[240px] w-full bg-[#080A0F] sm:h-[360px]">
               <Image
                 src="/assets/projects/avera-startup-award-chairman.jpg"
                 alt="Team AVERA receiving the SRM Easwari Student Startup Award from the Chairman at Easwari Startup Peravai – Brand Experience"
@@ -73,7 +73,7 @@ export function AchievementsSection() {
               />
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-7">
+            <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
               <div>
                 <div className="flex flex-wrap items-center gap-2.5 font-mono text-[10.5px] tracking-[0.16em] uppercase">
                   <Award className="h-3.5 w-3.5 text-[#91B8FF]" />
@@ -82,7 +82,7 @@ export function AchievementsSection() {
                   <span className="text-[#8E97A8]">2026</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-[26px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#F1F3F7]">
+                <h3 className="mt-4 font-display text-[22px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#F1F3F7] break-words sm:text-[26px]">
                   SRM Easwari Student Startup Award
                 </h3>
                 <p className="mt-3 text-[14.5px] leading-[1.68] text-[#B3BDCE]">

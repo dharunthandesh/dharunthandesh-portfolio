@@ -10,7 +10,7 @@ import { ContactSection } from "@/components/sections/ContactSection";
 
 export default function HomePage() {
   return (
-    <main className="relative bg-[#080A0F]">
+    <main className="relative w-full overflow-x-clip bg-[#080A0F]">
       <ChapterRail />
       <CinematicHero />
       <AboutSection />

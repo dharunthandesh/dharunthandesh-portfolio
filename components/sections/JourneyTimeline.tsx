@@ -87,7 +87,7 @@ export function JourneyTimeline() {
             {JOURNEY_ENTRIES.map((entry) => (
               <article
                 key={entry.id}
-                className="timeline-item relative border border-white/[0.08] bg-[#0C1018]/75 p-6 transition hover:border-white/[0.16] sm:p-7"
+                className="timeline-item relative border border-white/[0.08] bg-[#0C1018]/75 p-4 transition hover:border-white/[0.16] sm:p-7"
               >
                 {/* Node dot */}
                 <span
@@ -110,10 +110,10 @@ export function JourneyTimeline() {
                   )}
                 </div>
 
-                <h3 className="mt-3 font-display text-[22px] font-semibold tracking-[-0.015em] text-[#F1F3F7] sm:text-[25px]">
+                <h3 className="mt-3 font-display text-[20px] font-semibold tracking-[-0.015em] text-[#F1F3F7] break-words sm:text-[25px]">
                   {entry.title}
                 </h3>
-                <p className="mt-1 font-mono text-[12px] text-[#9BA5B7]">
+                <p className="mt-1 font-mono text-[11.5px] text-[#9BA5B7] break-words sm:text-[12px]">
                   {entry.organization}
                 </p>
                 <p className="mt-4 max-w-3xl text-[15px] leading-[1.7] text-[#B3BDCE]">

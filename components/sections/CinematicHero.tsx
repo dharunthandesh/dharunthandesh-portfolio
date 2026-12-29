@@ -42,10 +42,10 @@ export function CinematicHero() {
   }, [isIntroActive]);
 
   return (
-    <section
+        <section
       id="hero"
       ref={heroRef}
-      className="relative flex min-h-screen items-center overflow-hidden bg-[#080A0F] pt-24 pb-16 lg:pt-28 lg:pb-20"
+      className="relative flex min-h-screen items-center overflow-x-clip overflow-y-hidden bg-[#080A0F] pt-24 pb-16 lg:pt-28 lg:pb-20"
     >
       {/* Restrained studio key light & royal-blue atmospheric rim */}
       <div
@@ -90,7 +90,7 @@ export function CinematicHero() {
           </div>
 
           {/* Movie-title headline */}
-          <h1 className="hero-reveal font-display text-[clamp(3.3rem,10.2vw,8.4rem)] font-bold leading-[0.88] tracking-[-0.048em] text-[#F1F3F7]">
+          <h1 className="hero-reveal font-display text-[clamp(2.55rem,10.2vw,8.4rem)] font-bold leading-[0.9] tracking-[-0.045em] text-[#F1F3F7] break-words">
             <span className="block">{PROFILE.firstName}</span>
             <span className="block text-[#F1F3F7]">
               THANDESH<span className="text-[#4169E1]">.</span>
@@ -108,10 +108,10 @@ export function CinematicHero() {
           </div>
 
           {/* CTAs */}
-          <div className="hero-reveal mt-10 flex flex-wrap items-center gap-4">
+          <div className="hero-reveal mt-9 flex flex-wrap items-center gap-3 sm:mt-10 sm:gap-4">
             <a
               href="#work"
-              className="group inline-flex h-12 items-center gap-2.5 rounded-full bg-[#4169E1] px-7 text-[13.5px] font-medium text-[#F1F3F7] shadow-[0_12px_32px_rgba(65,105,225,0.3)] transition hover:bg-[#5278EB]"
+              className="group inline-flex h-11 items-center gap-2 rounded-full bg-[#4169E1] px-5 text-[13px] font-medium text-[#F1F3F7] shadow-[0_12px_32px_rgba(65,105,225,0.3)] transition hover:bg-[#5278EB] sm:h-12 sm:gap-2.5 sm:px-7 sm:text-[13.5px]"
             >
               <span>Explore My Work</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
@@ -119,7 +119,7 @@ export function CinematicHero() {
 
             <Link
               href="/recruiter"
-              className="group inline-flex h-12 items-center gap-2 rounded-full border border-white/[0.16] bg-white/[0.02] px-7 text-[13.5px] font-medium text-[#F1F3F7] transition hover:border-[#91B8FF]/55 hover:bg-[#141923]/80"
+              className="group inline-flex h-11 items-center gap-2 rounded-full border border-white/[0.16] bg-white/[0.02] px-5 text-[13px] font-medium text-[#F1F3F7] transition hover:border-[#91B8FF]/55 hover:bg-[#141923]/80 sm:h-12 sm:px-7 sm:text-[13.5px]"
             >
               <span>View Résumé</span>
               <ArrowUpRight className="h-4 w-4 text-[#91B8FF] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

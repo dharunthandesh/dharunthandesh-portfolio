@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { PROFILE } from "@/data/profile";
@@ -29,6 +29,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = "https://portfolio-dt-three.vercel.app";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#080A0F",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

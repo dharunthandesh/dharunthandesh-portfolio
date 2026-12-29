@@ -340,7 +340,7 @@ export function IntroSequence({ forcePlay = false, onComplete }: IntroSequencePr
         />
 
         {/* File Explorer Window */}
-        <div ref={explorerWrapRef} className="relative z-10 px-4 will-change-transform">
+        <div ref={explorerWrapRef} className="relative z-10 w-full max-w-[912px] px-3 sm:px-4 will-change-transform flex justify-center">
           <FileExplorer
             hoveredId={hoveredId}
             selectedId={selectedId}

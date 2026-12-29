@@ -10,7 +10,7 @@ export function ProjectShowcase() {
   return (
     <section
       id="work"
-      className="relative border-t border-white/[0.08] bg-[#080A0F] py-24 sm:py-32"
+      className="relative overflow-x-clip border-t border-white/[0.08] bg-[#080A0F] py-20 sm:py-32"
     >
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <ChapterHeading
@@ -61,7 +61,7 @@ export function ProjectShowcase() {
                     </span>
                   </div>
 
-                  <h3 className="mt-5 font-display text-[clamp(1.9rem,3.4vw,2.9rem)] font-semibold leading-[1.06] tracking-[-0.025em] text-[#F1F3F7]">
+                  <h3 className="mt-5 font-display text-[clamp(1.7rem,3.4vw,2.9rem)] font-semibold leading-[1.06] tracking-[-0.025em] text-[#F1F3F7] break-words">
                     <Link
                       href={`/projects/${project.slug}`}
                       className="transition hover:text-[#91B8FF]"

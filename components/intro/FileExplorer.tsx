@@ -192,7 +192,7 @@ export function FileExplorer({
           {/* Column headers */}
           <div
             className={cn(
-              "grid grid-cols-[1fr_110px] gap-2 border-b border-white/[0.06] px-4 py-2 text-[11px] font-medium text-[#7F889B] transition-opacity duration-500 md:grid-cols-[1fr_140px_115px_85px]",
+              "grid grid-cols-[minmax(0,1fr)_auto] gap-2 border-b border-white/[0.06] px-3 py-2 text-[11px] font-medium text-[#7F889B] transition-opacity duration-500 sm:px-4 md:grid-cols-[1fr_140px_115px_85px]",
               focusDim && "opacity-45"
             )}
           >
@@ -220,7 +220,7 @@ export function FileExplorer({
                     }
                   }}
                   className={cn(
-                    "relative grid grid-cols-[1fr_110px] items-center gap-2 rounded-[6px] border px-3 py-2.5 text-[13px] transition-all duration-300 md:grid-cols-[1fr_140px_115px_85px]",
+                    "relative grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 rounded-[6px] border px-2.5 py-2.5 text-[13px] transition-all duration-300 sm:px-3 md:grid-cols-[1fr_140px_115px_85px]",
                     isSelected && isDharun
                       ? "border-[#4169E1] bg-[#4169E1]/[0.20] text-[#F1F3F7] shadow-[0_0_0_1px_rgba(145,184,255,0.45),0_0_28px_rgba(65,105,225,0.34)]"
                       : isHovered

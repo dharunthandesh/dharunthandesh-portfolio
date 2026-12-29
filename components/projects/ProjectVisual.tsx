@@ -20,7 +20,7 @@ export function ProjectVisual({ project, compact = false }: ProjectVisualProps) 
       <div
         className={`relative w-full overflow-hidden border border-white/[0.1] ${
           isContain ? "bg-[#F4F6FA]" : "bg-[#0B0F17]"
-        } ${isContain && !compact ? "h-[380px] sm:h-[440px]" : heightClass}`}
+        } ${isContain && !compact ? "h-[280px] sm:h-[400px] lg:h-[440px]" : heightClass}`}
       >
         <Image
           src={project.coverImage}
@@ -42,9 +42,9 @@ export function ProjectVisual({ project, compact = false }: ProjectVisualProps) 
           />
         )}
         {/* Top frame metadata */}
-        <div className="relative z-10 flex items-center justify-between border-b border-white/[0.08] bg-[#080A0F]/88 px-4 py-2 font-mono text-[9.5px] tracking-[0.18em] text-[#D7DFEE] uppercase backdrop-blur-sm">
-          <span>CAPTURE / {project.slug}</span>
-          <span className="text-[#91B8FF]">{project.index}</span>
+        <div className="relative z-10 flex items-center justify-between gap-2 border-b border-white/[0.08] bg-[#080A0F]/88 px-3 py-2 font-mono text-[9.5px] tracking-[0.16em] text-[#D7DFEE] uppercase backdrop-blur-sm sm:px-4">
+          <span className="truncate">CAPTURE / {project.slug}</span>
+          <span className="shrink-0 text-[#91B8FF]">{project.index}</span>
         </div>
         {/* Bottom caption */}
         {project.coverCaption && (
@@ -72,9 +72,9 @@ export function ProjectVisual({ project, compact = false }: ProjectVisualProps) 
       />
 
       {/* Top technical frame bar */}
-      <div className="relative z-10 flex items-center justify-between border-b border-white/[0.07] bg-[#090D14]/85 px-4 py-2 font-mono text-[9.5px] tracking-[0.18em] text-[#8E97A8] uppercase">
-        <span>SCHEMATIC / {project.slug}</span>
-        <span className="text-[#91B8FF]">{project.index}</span>
+      <div className="relative z-10 flex items-center justify-between gap-2 border-b border-white/[0.07] bg-[#090D14]/85 px-3 py-2 font-mono text-[9.5px] tracking-[0.16em] text-[#8E97A8] uppercase sm:px-4">
+        <span className="truncate">SCHEMATIC / {project.slug}</span>
+        <span className="shrink-0 text-[#91B8FF]">{project.index}</span>
       </div>
 
       {/* Theme-specific clean SVG schematic */}

@@ -43,7 +43,7 @@ export function AboutSection() {
           {/* Right structured profile metadata */}
           <div className="space-y-8">
             {/* Education */}
-            <div className="border border-white/[0.09] bg-[#0C1018]/80 p-6 sm:p-7">
+            <div className="border border-white/[0.09] bg-[#0C1018]/80 p-5 sm:p-7">
               <div className="flex items-center gap-2.5 font-mono text-[10.5px] tracking-[0.2em] text-[#91B8FF] uppercase">
                 <GraduationCap className="h-4 w-4 text-[#4169E1]" />
                 <span>Education</span>
@@ -74,7 +74,7 @@ export function AboutSection() {
             </div>
 
             {/* Technical Interests */}
-            <div className="border border-white/[0.09] bg-[#0C1018]/65 p-6 sm:p-7">
+            <div className="border border-white/[0.09] bg-[#0C1018]/65 p-5 sm:p-7">
               <div className="flex items-center gap-2.5 font-mono text-[10.5px] tracking-[0.2em] text-[#91B8FF] uppercase">
                 <Sparkles className="h-4 w-4 text-[#4169E1]" />
                 <span>Focus Areas</span>

@@ -52,7 +52,7 @@ export function ContactSection() {
           <span className="text-[#9BA5B7]">THE NEXT CHAPTER</span>
         </div>
 
-        <h2 className="mt-6 max-w-4xl font-display text-[clamp(2.5rem,6.5vw,5.4rem)] font-bold leading-[0.98] tracking-[-0.038em] text-[#F1F3F7]">
+        <h2 className="mt-6 max-w-4xl font-display text-[clamp(2.15rem,6.5vw,5.4rem)] font-bold leading-[1.0] tracking-[-0.036em] text-[#F1F3F7] break-words">
           Let&apos;s build something that matters<span className="text-[#4169E1]">.</span>
         </h2>
 
